@@ -58,8 +58,6 @@ public class AskController {
                 .divide(BigDecimal.valueOf(1_000_000), 8, RoundingMode.HALF_UP);
         log.info("ask: inputTokens={} outputTokens={} total={} estCostUsd={}", in, out, in + out, cost);
 
-        log.info("Total Tokens used: {}", response.getMetadata().getUsage().getTotalTokens());
-
         return response.getResult().getOutput().getText();
     }
 }
