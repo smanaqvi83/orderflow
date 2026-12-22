@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: assistant-service
+  ai:
+    openai:
+      # No default on purpose: the app fails at the first call if the key is missing.
+      api-key: ${DEEPSEEK_API_KEY}
+      base-url: ${AI_BASE_URL:https://api.deepseek.com}
+      chat:
+        options:
+          model: ${AI_MODEL:deepseek-chat}
+          temperature: 0.3
+
+server:
+  port: 8081
