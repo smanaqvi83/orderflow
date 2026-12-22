@@ -1,0 +1,11 @@
+# Eval set for assistant-service.
+# Each case: a question, the document and passage that answer it, or answerable: false.
+# Week 1 target: 10 cases. Week 12 target: 30 cases (unanswerable, outdated and malicious ones included).
+cases: []
+# Example:
+# - id: refund-window-01
+#   question: "How many days do I have to return an item?"
+#   answerable: true
+#   source:
+#     document: policies/returns.md
+#     passage: "Items can be returned within 30 days of delivery."
