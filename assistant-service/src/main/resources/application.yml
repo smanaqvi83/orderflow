@@ -8,8 +8,16 @@ spring:
       base-url: ${AI_BASE_URL:https://api.deepseek.com}
       chat:
         options:
-          model: ${AI_MODEL:deepseek-chat}
+          model: ${AI_MODEL:deepseek-flash}
           temperature: 0.3
 
 server:
   port: 8081
+
+# DeepSeek list prices, USD per 1M tokens, checked 22 Dec 2026 (api-docs.deepseek.com/quick_start/pricing).
+# ponytail: uses peak, cache-miss rates, so estimates are an upper bound. Off-peak is half;
+# cache hits are $0.006. Track the real bill on DeepSeek's usage page.
+ai:
+  pricing:
+    input-per-million: 0.30
+    output-per-million: 1.20
